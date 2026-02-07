@@ -1,0 +1,180 @@
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #e9ebf2;
+}
+
+/* HEADER */
+header {
+  max-width: 1200px;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0a4fff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+nav ul li {
+  font-size: 14px;
+  color: #000;
+  cursor: pointer;
+}
+
+.contact-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* HERO WITH IMAGE */
+.hero {
+  height: 420px;
+  width: 100%;
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.25)
+    ),
+    url("https://hcltech.imgix.net/sites/default/files/inline-images/americas-mkt-deal-announcement-1440x500px.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 36px;
+  max-width: 720px;
+  margin-bottom: 14px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  max-width: 600px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  background: #0a4fff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 22px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ROI SECTION */
+.roi-section {
+  max-width: 1200px;
+  margin: -80px auto 60px;
+  padding: 0 20px;
+}
+
+.roi-cards {
+  background: linear-gradient(135deg, #4b6cff, #1e2cff);
+  border-radius: 16px;
+  padding: 24px;
+  color: #fff;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.roi-card h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.roi-card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* AI SEARCH */
+.ai-search {
+  margin-top: 30px;
+  background: #f1f2f7;
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.search-box {
+  max-width: 500px;
+  margin: 16px auto 0;
+  display: flex;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  padding: 12px 16px;
+  outline: none;
+}
+
+.search-box button {
+  border: none;
+  background: transparent;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .roi-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .roi-cards {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    display: none;
+  }
+}
